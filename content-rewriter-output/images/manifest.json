@@ -1,0 +1,77 @@
+{
+  "total_downloaded": 5,
+  "total_needed": 5,
+  "images": [
+    {
+      "file": "C:\\Users\\22980\\Desktop\\curcor\\content-rewriter-output\\images\\image-01.jpg",
+      "filename": "image-01.jpg",
+      "source_url": "https://pixabay.com/get/g2e62e2a72d0ea20e3dcd97ce593fe5a87a60e75c27a402a33c2977e9ed821568ce500b76c53e3aa2df5b724ab7b7a162d9986be9349466216786e5f0242a2e85_1280.jpg",
+      "source": "Pixabay",
+      "photographer": "g3gg0",
+      "photographer_url": "https://pixabay.com/users/g3gg0/",
+      "page_url": "https://pixabay.com/photos/cat-pet-animal-yawn-tired-sleep-3258931/",
+      "width": 5252,
+      "height": 3502,
+      "attribution_required": false,
+      "attribution_text": "",
+      "query": "morning sunlight cozy room"
+    },
+    {
+      "file": "C:\\Users\\22980\\Desktop\\curcor\\content-rewriter-output\\images\\image-02.jpg",
+      "filename": "image-02.jpg",
+      "source_url": "https://pixabay.com/get/g1984e7d5910264dedb0522c95a409b847cfddd9c684d6c4bfd0051d5f92285df1ffd33296f7ee0c63780c82f195570123348daff69a21a61f68ae7448656aa02_1280.jpg",
+      "source": "Pixabay",
+      "photographer": "Pexels",
+      "photographer_url": "https://pixabay.com/users/Pexels/",
+      "page_url": "https://pixabay.com/photos/bed-sleeping-woman-resting-relax-1836316/",
+      "width": 5184,
+      "height": 3456,
+      "attribution_required": false,
+      "attribution_text": "",
+      "query": "morning sunlight cozy room"
+    },
+    {
+      "file": "C:\\Users\\22980\\Desktop\\curcor\\content-rewriter-output\\images\\image-03.jpg",
+      "filename": "image-03.jpg",
+      "source_url": "https://pixabay.com/get/g4285202b347dc9fe6605b9714dda59b7002ddd87c6c14e7f5ee4e0924b5ca9df860260de3fc74b36bea257956a5d2eedd4397d3ad050d03b847ba44cfc7ddc14_1280.jpg",
+      "source": "Pixabay",
+      "photographer": "leemelina08",
+      "photographer_url": "https://pixabay.com/users/leemelina08/",
+      "page_url": "https://pixabay.com/photos/home-sofa-living-room-decoration-1622401/",
+      "width": 2398,
+      "height": 1599,
+      "attribution_required": false,
+      "attribution_text": "",
+      "query": "morning sunlight cozy room"
+    },
+    {
+      "file": "C:\\Users\\22980\\Desktop\\curcor\\content-rewriter-output\\images\\image-04.jpg",
+      "filename": "image-04.jpg",
+      "source_url": "https://pixabay.com/get/g0afe087b48f1d81a6282d16e5addfb131efbf873366b3a0e85b51bcc24a39c2f1d87c819ceb35c829a4fc0a10f24d442c0623313490204cbb25f9f8907945c3d_1280.jpg",
+      "source": "Pixabay",
+      "photographer": "keresi72",
+      "photographer_url": "https://pixabay.com/users/keresi72/",
+      "page_url": "https://pixabay.com/photos/wall-furniture-design-apartment-416060/",
+      "width": 1920,
+      "height": 1080,
+      "attribution_required": false,
+      "attribution_text": "",
+      "query": "morning sunlight cozy room"
+    },
+    {
+      "file": "C:\\Users\\22980\\Desktop\\curcor\\content-rewriter-output\\images\\image-05.jpg",
+      "filename": "image-05.jpg",
+      "source_url": "https://pixabay.com/get/g104a0d8b2d701c4e7aaf478a4a4efcf9d710a3d9799c20b4e1d307c5543ab65741cf61ce0760850e358f02c049fb030288817fa5bb97994b17215ecc00eb1a6c_1280.jpg",
+      "source": "Pixabay",
+      "photographer": "pixifant",
+      "photographer_url": "https://pixabay.com/users/pixifant/",
+      "page_url": "https://pixabay.com/photos/sunbeams-forest-fog-trees-woods-1547273/",
+      "width": 3500,
+      "height": 2327,
+      "attribution_required": false,
+      "attribution_text": "",
+      "query": "morning sunlight cozy room"
+    }
+  ],
+  "suggestions_for_missing": []
+}
